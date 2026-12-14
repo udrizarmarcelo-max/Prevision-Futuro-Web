@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Previsión Futuro Seguros</title>
+<meta name="claude:search" content="Sitio web de un productor asesor de seguros con portada a pantalla completa, estadísticas animadas, gráficos interactivos, simulador de retiro, sección de caución de alquiler, calculadora simple de seguro de hogar y cotizador por chat. Estilo en azules suaves con celeste, verde y dorado y paneles translúcidos. Similar a una landing page financiera premium.">
+<meta name="description" content="Marcelo Udrizar, productor asesor de seguros en Quilmes y Zona Sur. Vida, retiro y ahorro, caución de alquiler, auto, moto, hogar, comercio y ART. Comparo 12 aseguradoras.">
+<link rel="canonical" href="https://prevision-futuro-web.vercel.app/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0E1F38">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Previsión Futuro Seguros">
+<meta property="og:title" content="Previsión Futuro Seguros · Marcelo Udrizar, productor asesor de seguros">
+<meta property="og:description" content="Vida, retiro y ahorro, caución de alquiler, auto, hogar y comercio. Comparo 12 aseguradoras y te acompaño en cada siniestro. Quilmes y Zona Sur.">
+<meta property="og:url" content="https://prevision-futuro-web.vercel.app/">
+<meta property="og:image" content="https://prevision-futuro-web.vercel.app/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"InsuranceAgency","name":"Previsión Futuro Seguros","url":"https://prevision-futuro-web.vercel.app/","logo":"https://prevision-futuro-web.vercel.app/img/logo.png","image":"https://prevision-futuro-web.vercel.app/img/og.jpg","telephone":"+5491125883530","email":"previsionfuturo.seg@gmail.com","founder":{"@type":"Person","name":"Marcelo Udrizar","jobTitle":"Productor Asesor de Seguros"},"address":{"@type":"PostalAddress","addressLocality":"Quilmes","addressRegion":"Buenos Aires","addressCountry":"AR"},"areaServed":["Quilmes","Bernal","Avellaneda","Berazategui","Ezpeleta","San Francisco Solano","Florencio Varela"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"}],"sameAs":["https://instagram.com/marceloudrizarseguros","https://instagram.com/elladobdelseguro"],"knowsAbout":["Seguro de vida","Seguro de retiro","Seguro de caución de alquiler","Seguro de auto","Seguro de hogar","Seguro de comercio","ART"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0E1F38;--bg2:#15305A;--ink:#F1F5FC;--mut:#B3C2DA;--cel:#8CCBF2;--blu:#6E9CF0;--grn:#3CC98A;--gold:#F2BE4A;--glass:rgba(22,46,84,.66);--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:linear-gradient(180deg,#0E1F38 0%,#13294B 35%,#102443 70%,#0C1C34 100%);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.06;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,50px)}a{color:var(--gold)}img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}.sec{padding:100px 0;position:relative}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2);box-shadow:0 10px 40px rgba(4,12,28,.25)}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--cel);font-weight:600;font-size:15px;margin-bottom:14px}.kick::before{content:"";width:28px;height:2px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.b-gold{background:var(--gold);color:#0E1F38}.b-glass{background:rgba(255,255,255,.1);color:var(--ink);border:1px solid var(--line)}.b-grn{background:var(--grn);color:#08241A}
+.lead2{color:var(--mut);max-width:660px;margin:18px 0 40px}
+:focus-visible{outline:3px solid var(--cel);outline-offset:3px}
+.src{font-size:13px;color:var(--mut)}.src a{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:50;background:rgba(14,31,56,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand span.l{width:52px;height:52px;border-radius:50%;background:#FFFDF2;display:grid;place-items:center;box-shadow:0 0 0 2px var(--gold)}
+.brand b{font-family:"Plus Jakarta Sans";font-size:18px;line-height:1.1}.brand small{display:block;font-size:11px;letter-spacing:.12em;color:var(--mut);font-weight:600}
+.links{display:flex;gap:24px;font-size:15px}.links a{color:#D8E2F2;text-decoration:none}.links a:hover{color:var(--gold)}
+@media(max-width:980px){.links{display:none}}
+@media(max-width:520px){.nav{flex-wrap:nowrap;min-height:68px}.brand small{display:none}.brand b{font-size:16px}.brand span.l{width:44px;height:44px}.brand span.l img{width:36px;height:36px}.nav .btn{min-height:42px!important;padding:0 14px;font-size:14px}}
+</style>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#inicio"><span class="l"><img src="img/logo.png" alt="Logo Previsión Futuro" width="44" height="44"></span><span><b>Previsión Futuro</b><small>SEGUROS GENERALES</small></span></a>
+<nav class="links" aria-label="Principal"><a href="#vida">Vida y retiro</a><a href="#caucion">Caución</a><a href="#reclamos">Reclamos</a><a href="#coberturas">Coberturas</a><a href="#hogar">Tu casa</a><a href="#datos">Datos</a><a href="#chat">Cotizar</a></nav>
+<a class="btn b-gold" href="#chat" style="min-height:46px">Cotizá ahora</a>
+</div>
+</header>
+
+<style>
+.hero{position:relative;min-height:calc(100vh - 76px);display:flex;align-items:center;overflow:hidden;padding:70px 0 120px}
+.hero .ph{position:absolute;top:0;right:0;bottom:0;width:62%;background:url(img/obelisco.webp) 50% 30%/cover;will-change:transform}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(90deg,#0E1F38 0%,#0E1F38 34%,rgba(14,31,56,.82) 44%,rgba(14,31,56,.25) 58%,rgba(14,31,56,0) 70%),linear-gradient(0deg,#0E1F38 0%,rgba(14,31,56,0) 26%)}
+.hero h1{font-size:clamp(46px,7vw,90px);line-height:.98;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hcol{position:relative;max-width:600px}
+.lead{font-size:20px;color:#D3DEEF;max-width:540px;margin:22px 0 30px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:99px;font-size:14px;color:#D8E2F2;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--grn);animation:pu 2s infinite}@keyframes pu{0%{box-shadow:0 0 0 0 rgba(60,201,138,.7)}100%{box-shadow:0 0 0 14px rgba(60,201,138,0)}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.chips a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
+.chips a i{width:8px;height:8px;border-radius:50%;flex:none}
+.marq{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line);background:rgba(14,31,56,.78);padding:20px 0;overflow:hidden}
+.marq div{display:flex;gap:60px;width:max-content;animation:mq 36s linear infinite;font-family:"Plus Jakarta Sans";font-weight:700;color:#9DB0CF;font-size:19px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:860px){.hero{display:block;padding:0 0 110px;min-height:0}.hero .ph{position:relative;width:100%;height:56vh;min-height:340px;background-position:50% 25%}.hero .sh{background:linear-gradient(0deg,#0E1F38 0%,#0E1F38 calc(100% - 56vh),rgba(14,31,56,0) calc(100% - 56vh + 140px))}.hcol{margin-top:-80px}}
+</style>
+<section class="hero" id="inicio">
+<div class="ph" aria-hidden="true"></div><div class="sh" aria-hidden="true"></div>
+<div class="wrap" style="position:relative;width:100%">
+<div class="hcol">
+<span class="pill glass"><span class="dot"></span>Respondo hoy · lunes a sábado de 9 a 18</span>
+<h1 class="rv">Tu escudo<br>en <em>Zona Sur.</em></h1>
+<p class="lead rv">Soy Marcelo Udrizar, productor asesor de seguros. Analizo tus riesgos, comparo entre 12 aseguradoras y te explico todo en criollo. Y cuando pasa algo, estoy del otro lado del teléfono.</p>
+<div class="rv" style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn b-gold" href="#chat">Cotizá por chat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn b-glass" href="#vida">Pensá en tu retiro</a>
+</div>
+<div class="chips rv"><a class="glass" href="#vida"><i style="background:var(--gold)"></i>Vida, retiro y ahorro</a><a class="glass" href="#caucion"><i style="background:var(--cel)"></i>Caución de alquiler</a><a class="glass" href="#coberturas"><i style="background:var(--grn)"></i>Auto, hogar y comercio</a></div>
+</div>
+</div>
+<div class="marq" aria-label="Aseguradoras con las que trabajo"><div id="marq"></div></div>
+</section>
+
+<style>
+.vida{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.vida .pic{border-radius:28px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.vida .pic img{width:100%;height:100%;object-fit:cover;object-position:35% 30%}
+.vida .pic .q{position:absolute;left:16px;right:16px;bottom:16px;padding:18px 20px;font-family:"Plus Jakarta Sans";font-weight:700;font-size:19px;line-height:1.3}
+.pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.pil div{padding:22px}.pil b{display:block;font-family:"Plus Jakarta Sans";font-size:20px;margin:12px 0 6px}.pil p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.pil span{width:46px;height:46px;border-radius:14px;display:grid;place-items:center}
+.sim{padding:28px}.sim label{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px;margin-top:8px}.sim output{color:var(--gold);font-family:"Plus Jakarta Sans";font-size:18px}
+input[type=range]{width:100%;accent-color:var(--gold);height:32px}
+.cmp{display:grid;gap:12px;margin:18px 0}.cmp p{margin:0 0 6px;font-size:15px;color:var(--mut)}
+.bar{height:48px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:12px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.bar span{position:relative;z-index:1;display:flex;align-items:center;height:100%;padding:0 14px;font-weight:700;font-size:15px;white-space:nowrap}
+@media(max-width:960px){.vida{grid-template-columns:minmax(0,1fr)}.vida .pic{aspect-ratio:4/3}.pil{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="vida">
+<div class="wrap">
+<span class="kick">Vida, retiro y ahorro</span>
+<h2 class="rv" style="max-width:820px">Tu futuro no se improvisa. Se arma de a poco, desde hoy.</h2>
+<p class="lead2 rv">Un seguro de vida protege a los que querés si a vos te pasa algo. Un plan de retiro te ayuda a llegar a la jubilación con un ahorro propio. Te ayudo a elegir el que va con tu momento de vida.</p>
+<div class="vida">
+<div class="pic rv"><img src="img/pensando.webp" alt="Marcelo Udrizar pensando en el futuro" loading="lazy"><p class="q glass" style="margin:0">“La mejor época para empezar a ahorrar para tu retiro fue hace diez años. La segunda mejor es hoy.”</p></div>
+<div>
+<div class="pil">
+<div class="glass rv"><span style="background:rgba(242,190,74,.18);color:var(--gold)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span><b>Seguro de vida</b><p>Si te pasa algo, tu familia recibe un capital para seguir adelante.</p></div>
+<div class="glass rv"><span style="background:rgba(140,203,242,.18);color:var(--cel)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><b>Retiro</b><p>Un ahorro propio para sumar a tu jubilación y vivir tranquilo.</p></div>
+<div class="glass rv"><span style="background:rgba(60,201,138,.18);color:var(--grn)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><b>Ahorro</b><p>Aportes mensuales con disciplina, para un objetivo que elegís vos.</p></div>
+</div>
+<div class="sim glass rv">
+<div class="tabs" role="tablist" aria-label="Compañía" id="cias"></div>
+<div class="tabs" role="tablist" aria-label="Moneda" id="mons"><button class="tab" role="tab" data-m="usd">En dólares</button><button class="tab" role="tab" data-m="ars">En pesos</button></div>
+<h3 style="font-size:24px" id="simTit">Simulá tu ahorro</h3>
+<p style="color:var(--mut);margin:8px 0 10px;font-size:15px" id="prodTxt"></p>
+<label for="edad">Tu edad hoy <output id="oedad"></output></label><input id="edad" type="range" min="18" max="55" value="30">
+<label for="aporte">Tu aporte por mes <output id="oaporte"></output></label><input id="aporte" type="range" min="60" max="1000" step="10" value="100">
+<p style="margin:14px 0 0;font-size:15px;color:var(--mut)">Ahorrando hasta los 65 años (<b id="anios" style="color:var(--ink)"></b>), ponés en total <b id="totAp" style="color:var(--ink)"></b>. Así podría crecer:</p>
+<div class="cmp" aria-live="polite" id="esc"></div>
+<p id="simMsg" style="margin:0 0 14px"></p>
+<p class="src" style="margin:0 0 18px" id="simNota"></p>
+<a class="btn b-gold" id="vidaWa" href="#">Quiero armar mi plan</a>
+</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.cau{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.who{padding:28px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter;cursor:pointer}
+.tab[aria-selected=true]{background:var(--gold);color:#0E1F38;border-color:var(--gold)}
+.who ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:12px}
+.who li{display:flex;gap:12px;font-size:16px}.who li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;margin-top:1px;background:var(--grn) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/15px no-repeat}
+.steps{padding:28px;display:flex;flex-direction:column;gap:0}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:16px 0;position:relative}
+.step b.n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:"Plus Jakarta Sans";font-size:22px;background:rgba(140,203,242,.15);color:var(--cel);border:1px solid rgba(140,203,242,.4);position:relative;z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;left:27px;top:72px;bottom:-16px;width:2px;background:linear-gradient(var(--cel),transparent)}
+.step h3{font-size:20px;margin:6px 0 4px}.step p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.cau{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="caucion" style="background:linear-gradient(180deg,transparent,rgba(30,62,110,.35),transparent)">
+<div class="wrap">
+<span class="kick">Caución de alquiler</span>
+<h2 class="rv" style="max-width:780px">Alquilá sin pedirle a nadie que te salga de garante</h2>
+<p class="lead2 rv">El seguro de caución reemplaza a la garantía propietaria: una aseguradora le garantiza al dueño que se va a cumplir el contrato. Lo gestiono con Hipotecario Seguros, para todo el país.</p>
+<div class="cau">
+<div class="who glass rv">
+<div class="tabs" role="tablist" aria-label="¿Quién sos?"><button class="tab" role="tab" aria-selected="true" data-w="0">Soy inquilino</button><button class="tab" role="tab" aria-selected="false" data-w="1">Soy propietario</button><button class="tab" role="tab" aria-selected="false" data-w="2">Tengo inmobiliaria</button></div>
+<div id="whoBody" aria-live="polite"></div>
+</div>
+<div class="steps glass rv">
+<h3 style="font-size:24px;margin-bottom:6px">Así de simple</h3>
+<div class="step"><b class="n">1</b><div><h3>Me escribís</h3><p>Me contás qué querés alquilar y dónde.</p></div></div>
+<div class="step"><b class="n">2</b><div><h3>Armamos la solicitud</h3><p>Te digo qué papeles necesitás según tu caso y te ayudo a presentarlos.</p></div></div>
+<div class="step"><b class="n">3</b><div><h3>Se emite la póliza</h3><p>La aseguradora analiza la solicitud y, con la aprobación, tenés tu garantía.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.tl{padding:28px}.tl .step{grid-template-columns:56px minmax(0,1fr)}
+.tl .step b.n{background:rgba(242,190,74,.16);color:var(--gold);border-color:rgba(242,190,74,.45)}
+.tl .step:not(:last-child)::after{background:linear-gradient(var(--gold),transparent)}
+.ck{padding:28px}.ckg{margin-top:16px}.ckg h4{margin:16px 0 8px;font:700 15px Inter;color:var(--cel)}
+.ckg label{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 10px;border-radius:12px;cursor:pointer;font-size:16px}
+.ckg label:hover{background:rgba(255,255,255,.05)}
+.ckg input{width:22px;height:22px;accent-color:var(--grn);flex:none}
+.prog{height:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:10px 0 4px}.prog i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--cel),var(--grn));transition:width .4s}
+.note{margin-top:22px;padding:18px 20px;border-radius:16px;background:rgba(140,203,242,.08);border:1px solid rgba(140,203,242,.25);font-size:15px;color:#D3DEEF}
+@media(max-width:900px){.rec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="reclamos">
+<div class="wrap">
+<span class="kick">Servicio exclusivo para mis clientes</span>
+<h2 class="rv" style="max-width:860px">Si te chocan, no te quedás solo: te acompañamos hasta que cobrás</h2>
+<p class="lead2 rv" style="max-width:780px">Además de asesorarte como productor de seguros, si sos mi cliente y otro te causa un daño, te conecto con un estudio jurídico dirigido por un abogado especialista en siniestros, que se encarga de toda la gestión del reclamo. Desde el momento en que se produce el daño hasta que cobrás a la aseguradora del otro. Y no tiene ningún costo para vos.</p>
+<div class="rec">
+<div class="tl steps glass rv">
+<h3 style="font-size:24px;margin-bottom:6px">Del choque al cobro, paso a paso</h3>
+<div class="step"><b class="n">1</b><div><h3>Pasó el siniestro</h3><p>Me avisás y te digo qué datos tomar en el lugar, para no perder nada importante.</p></div></div>
+<div class="step"><b class="n">2</b><div><h3>Juntamos la documentación</h3><p>Te guío con fotos, presupuestos y papeles. Usá la lista de al lado para no olvidarte nada.</p></div></div>
+<div class="step"><b class="n">3</b><div><h3>El estudio jurídico reclama</h3><p>Los abogados presentan el reclamo ante la aseguradora del tercero y le hacen el seguimiento.</p></div></div>
+<div class="step"><b class="n">4</b><div><h3>Cobrás tu reclamo</h3><p>Seguimos tu caso en cada etapa hasta que recibís lo que te corresponde.</p></div></div>
+<p class="note" style="margin-bottom:0">La gestión legal está a cargo del estudio jurídico. Yo te conecto con ellos y sigo de cerca tu caso hasta el final. Sin ningún costo para vos.</p>
+</div>
+<div class="ck glass rv">
+<h3 style="font-size:24px">¿Qué necesito para reclamar?</h3>
+<p style="color:var(--mut);margin:6px 0 0;font-size:15px">Marcá lo que ya tenés. Así sabés qué te falta.</p>
+<div class="prog" aria-hidden="true"><i id="ckBar"></i></div>
+<p style="margin:0;font-size:15px" aria-live="polite"><b id="ckTxt"></b></p>
+<div class="ckg" id="ckList"></div>
+<a class="btn b-gold" id="ckWa" href="#" style="margin-top:18px">Me chocaron, quiero reclamar</a>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.cov{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cv2{padding:26px;display:flex;flex-direction:column;gap:12px;cursor:pointer;text-align:left;color:var(--ink);font:inherit;transition:transform .3s,background .3s,border-color .3s}
+.cv2:hover{border-color:rgba(140,203,242,.6)}
+.cv2 .ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(140,203,242,.22),rgba(60,201,138,.22));color:var(--cel)}
+.cv2 .h{font-family:"Plus Jakarta Sans";font-weight:800;font-size:22px;line-height:1.1}.cv2 .p{color:var(--mut);font-size:15px;line-height:1.5}
+.cv2 .ul{color:#DCE5F3;font-size:15px;line-height:1.55;display:none}.cv2 .ul span{display:block}.cv2 .ul span::before{content:"• ";color:var(--gold)}.cv2[aria-expanded=true] .ul{display:block}
+.cv2[aria-expanded=true]{border-color:var(--gold)}
+.cv2 .mas{font-size:14px;font-weight:600;color:var(--gold);margin-top:auto}
+@media(max-width:1000px){.cov{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cov{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="coberturas">
+<div class="wrap">
+<span class="kick">Coberturas</span>
+<h2 class="rv" style="max-width:720px;margin-bottom:40px">Todo lo que necesitás proteger, con un solo asesor</h2>
+<div class="cov" id="cov"></div>
+</div>
+</section>
+
+<style>
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.q3{padding:28px;display:flex;flex-direction:column;gap:22px}
+.qn{display:flex;gap:14px;align-items:flex-start}.qn b.n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#0E1F38;display:grid;place-items:center;font-family:"Plus Jakarta Sans"}
+.qn .t{font-weight:700;font-size:18px}.qn .s{font-size:14px;color:var(--mut)}
+.qn .v{font-family:"Plus Jakarta Sans";font-weight:800;font-size:24px;color:var(--gold);margin-left:auto;white-space:nowrap}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.ex button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font:500 14px Inter;cursor:pointer}.ex button:hover{border-color:var(--gold)}
+.out{padding:28px;display:flex;flex-direction:column;gap:18px}
+.house{display:flex;align-items:center;gap:18px}.house svg{flex:none}
+.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pay div{border-radius:18px;padding:18px}.pay small{display:block;font-size:14px;color:#DCE5F3}.pay b{font-family:"Plus Jakarta Sans";font-size:clamp(26px,3vw,36px)}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="hogar">
+<div class="wrap">
+<span class="kick">Tu casa, bien asegurada</span>
+<h2 class="rv" style="max-width:820px">Si asegurás tu casa por la mitad, te pagan la mitad</h2>
+<p class="lead2 rv">Es así de simple: si tu casa vale 100 y la aseguraste por 50, ante un daño el seguro te cubre la mitad. Probalo con tus números.</p>
+<div class="hg">
+<div class="q3 glass rv">
+<div><div class="qn"><b class="n">1</b><div><div class="t">¿Cuánto vale tu casa hoy?</div><div class="s">Lo que te costaría volver a construirla.</div></div><span class="v" id="ovr"></span></div><input id="vr" type="range" min="20" max="300" step="5" value="120" aria-label="Valor de tu casa en millones"></div>
+<div><div class="qn"><b class="n">2</b><div><div class="t">¿Por cuánto la aseguraste?</div><div class="s">El monto que figura en tu póliza.</div></div><span class="v" id="osa"></span></div><input id="sa" type="range" min="10" max="300" step="5" value="60" aria-label="Monto asegurado en millones"></div>
+<div><div class="qn"><b class="n">3</b><div><div class="t">¿Qué se rompió?</div><div class="s">Elegí un ejemplo o mové el control.</div></div><span class="v" id="odn"></span></div><input id="dn" type="range" min="1" max="100" step="1" value="20" aria-label="Costo del daño en millones">
+<div class="ex"><button data-d="4">Se inundó la cocina</button><button data-d="8">Te robaron</button><button data-d="20">Se incendió un ambiente</button></div></div>
+<p class="src" style="margin:0">Montos en millones de pesos, como ejemplo. Es la regla proporcional del art. 65 de la Ley de Seguros 17.418. Algunas coberturas, como las contratadas a primer riesgo, funcionan distinto: siempre depende de tu póliza.</p>
+</div>
+<div class="out glass rv" aria-live="polite">
+<div class="house">
+<svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"><defs><clipPath id="hc"><path d="M8 44 48 12l40 32v44H8Z"/></clipPath></defs><path d="M8 44 48 12l40 32v44H8Z" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)" stroke-width="2"/><rect id="fill" x="0" y="88" width="96" height="0" fill="#F2BE4A" clip-path="url(#hc)" style="transition:all .6s"/></svg>
+<div><p style="margin:0;color:var(--mut);font-size:15px">Tu casa está asegurada al</p><p class="num" style="font-size:48px;font-weight:800" id="pct"></p></div>
+</div>
+<div class="pay"><div style="background:rgba(60,201,138,.2);border:1px solid rgba(60,201,138,.5)"><small>El seguro te paga</small><b id="t2"></b></div><div style="background:rgba(255,120,120,.16);border:1px solid rgba(255,120,120,.45)"><small>Vos ponés de tu bolsillo</small><b id="t3"></b></div></div>
+<div class="bar" aria-hidden="true"><i id="b2" style="background:rgba(60,201,138,.6)"></i><i id="b3" style="background:rgba(255,120,120,.5);left:auto;right:0"></i></div>
+<p style="margin:0;font-size:17px" id="msg"></p>
+<a class="btn b-gold" href="https://wa.me/5491125883530?text=Hola%20Marcelo%2C%20quiero%20revisar%20por%20cu%C3%A1nto%20est%C3%A1%20asegurada%20mi%20casa" style="align-self:flex-start">Revisemos tu póliza gratis</a>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.st{padding:26px;display:flex;flex-direction:column;gap:10px;transition:transform .3s,border-color .3s}.st:hover{transform:translateY(-6px);border-color:rgba(242,190,74,.6)}
+.st .num{font-size:clamp(40px,4.6vw,58px);font-weight:800}.st p{margin:0;color:#D3DEEF;font-size:16px;line-height:1.45}
+.charts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.ch{padding:28px}.ch h3{font-size:24px;margin-bottom:6px}.ch .sub{color:var(--mut);font-size:15px;margin:0 0 18px}.cv{position:relative;height:290px}
+@media(max-width:980px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.charts{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="datos">
+<div class="wrap">
+<span class="kick">La realidad, en números</span>
+<h2 class="rv" style="max-width:780px">Muchos se enteran de que estaban mal asegurados el día del problema</h2>
+<p class="lead2 rv">Datos públicos del mercado asegurador y de seguridad en Argentina.</p>
+<div class="stats">
+<div class="st glass rv"><span class="num" style="color:var(--cel)">1 de <span data-n="5">5</span></span><p>autos circula sin seguro en Argentina: más de 3 millones de vehículos.</p></div>
+<div class="st glass rv"><span class="num" style="color:var(--grn)"><span data-n="17">17</span>%</span><p>de los hogares tiene seguro. Más de 8 millones enfrentan un imprevisto sin respaldo.</p></div>
+<div class="st glass rv"><span class="num" style="color:var(--gold)"><span data-n="31.3" data-d="1">31,3</span>%</span><p>de los robos de autos del AMBA ocurre en la Zona Sur del Gran Buenos Aires.</p></div>
+<div class="st glass rv"><span class="num" style="color:var(--blu)">+<span data-n="55000">55.000</span></span><p>robos de vehículos denunciados en la provincia de Buenos Aires en 2024.</p></div>
+</div>
+<div class="charts">
+<div class="ch glass rv"><h3>¿Dónde roban más autos?</h3><p class="sub">Robos de vehículos en el AMBA, por zona.</p><div class="cv"><canvas id="cZona" role="img" aria-label="Gráfico de robos de autos por zona del AMBA: Oeste 48,4%, Sur 31,3%, CABA 16,2%, Norte 4%"></canvas></div></div>
+<div class="ch glass rv"><h3>Los robos aumentaron</h3><p class="sub">Robos de vehículos denunciados en el país.</p><div class="cv"><canvas id="cRobos" role="img" aria-label="Robos de vehículos denunciados en Argentina: 91.574 en 2023 y unos 103.600 en 2024"></canvas></div></div>
+</div>
+<p class="src" style="margin-top:18px">Fuentes: <a href="https://perfil.com/sociedad/uno-de-cada-cinco-autos-circula-sin-seguro-en-la-argentina-hay-mas-de-3-millones-de-vehiculos-sin-cobertura-aSPS34w05tHr">Perfil</a> · <a href="https://www.iprofesional.com/finanzas/467089-aseguradoras-en-argentina-suman-ia-y-autos-conectados-para-el-negocio">iProfesional</a> · <a href="https://mercado.com.ar/finanzas/la-caja-estima-que-solo-17-de-viviendas-urbanas-asegurables-tiene-seguro-de-hogar">Mercado</a> · <a href="https://www.iprofesional.com/autos/429265-se-conocieron-los-autos-mas-robados-en-buenos-aires">Indicador de Robo Vehicular de Ituran, vía iProfesional</a> · <a href="https://www.lanacion.com.ar/seguridad/piranas-concretaron-otro-violento-robo-de-un-auto-en-el-conurbano-nid29042025/">La Nación</a></p>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.about .pic{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.about .badge{position:absolute;left:16px;bottom:16px;right:16px;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.road{padding:22px;margin-top:26px}.road svg{width:100%;height:auto;display:block}
+.road .ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}.road .ms b{display:block;font-family:"Plus Jakarta Sans";font-size:17px}.road .ms span{font-size:13px;color:var(--mut);line-height:1.35;display:block}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="quien">
+<div class="wrap about">
+<div class="pic rv"><img src="img/retrato.webp" alt="Marcelo Udrizar, productor asesor de seguros" loading="lazy"><div class="badge glass"><span style="width:42px;height:42px;border-radius:12px;background:var(--gold);color:#0E1F38;display:grid;place-items:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b style="display:block">Marcelo Udrizar</b><span style="font-size:14px;color:var(--mut)">Productor Asesor de Seguros · Mat. 109.334</span></span></div></div>
+<div>
+<span class="kick">Quién soy</span>
+<h2 class="rv">Mi trabajo es que estés bien cubierto, no solo asegurado</h2>
+<p class="rv" style="color:#D3DEEF;margin:20px 0 0">Soy productor asesor de seguros. Antes de cotizar, me tomo el tiempo de entender tu situación: qué tenés, qué podría pasar y cuánto te afectaría. Recién ahí comparo compañías y te recomiendo lo que de verdad te conviene.</p>
+<p class="rv" style="color:#D3DEEF;margin:14px 0 0">Antes de dedicarme a los seguros, supervisé equipos de trabajo en grandes empresas industriales, con actividades de alto riesgo. Mi tarea era cuidar la seguridad del personal, prevenir accidentes y que el trabajo se hiciera dentro de las normas de higiene y seguridad. Esa experiencia hoy es un plus: miro tus riesgos como los mira alguien que estuvo en el lugar.</p>
+<p class="rv" style="color:#D3DEEF;margin:14px 0 0">Te hablo claro, te respondo yo y te acompaño también cuando hay un siniestro.</p>
+<div class="road glass rv" aria-label="Cómo trabajo, en tres pasos">
+<svg viewBox="0 0 400 110" aria-hidden="true">
+<path id="roadPath" d="M10 95 C 90 95, 110 65, 170 58 S 280 28, 390 12" fill="none" stroke="url(#gr)" stroke-width="8" stroke-linecap="round"/>
+<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#8CCBF2"/><stop offset=".55" stop-color="#3CC98A"/><stop offset="1" stop-color="#F2BE4A"/></linearGradient></defs>
+<circle cx="40" cy="94" r="7" fill="#13294B" stroke="#8CCBF2" stroke-width="4"/><circle cx="190" cy="54" r="7" fill="#13294B" stroke="#3CC98A" stroke-width="4"/><circle cx="340" cy="22" r="7" fill="#13294B" stroke="#F2BE4A" stroke-width="4"/>
+</svg>
+<div class="ms"><div><b>Analizo</b><span>Tus riesgos reales</span></div><div><b>Comparo</b><span>12 compañías, cobertura y precio</span></div><div><b>Acompaño</b><span>Renovaciones y siniestros</span></div></div>
+</div>
+<div class="glass rv" style="padding:22px;margin-top:16px;display:flex;gap:16px;align-items:flex-start">
+<span style="flex:none;width:46px;height:46px;border-radius:14px;background:rgba(60,201,138,.18);color:var(--grn);display:grid;place-items:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 18h16"/><path d="M6 18v-5a6 6 0 0 1 12 0v5"/><path d="M12 7V4"/></svg></span>
+<div><b style="display:block;font-family:'Plus Jakarta Sans';font-size:19px">Para empresas y comercios: mirada de prevención</b><p style="margin:6px 0 0;color:var(--mut);font-size:15px">Antes de asegurar tu ART, los accidentes personales de tu equipo o tu comercio, recorremos juntos los riesgos de tu actividad. Así elegís coberturas acordes a lo que realmente hacen. Complementa al servicio de higiene y seguridad de tu empresa, no lo reemplaza.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.chatw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.phone{max-width:470px;width:100%;margin:0 auto;border-radius:32px;overflow:hidden}
+.phone .top{display:flex;align-items:center;gap:12px;padding:14px 18px;background:rgba(110,156,240,.2)}
+.phone .top img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.msgs{padding:20px 16px;display:flex;flex-direction:column;gap:10px;min-height:360px}
+.m{max-width:82%;padding:11px 15px;border-radius:18px;font-size:15px;line-height:1.45;animation:mi .35s ease both}
+.m.me{align-self:flex-start;background:rgba(255,255,255,.1);border-bottom-left-radius:6px}.m.yo{align-self:flex-end;background:var(--gold);color:#0E1F38;font-weight:600;border-bottom-right-radius:6px}
+@keyframes mi{from{opacity:0;transform:translateY(8px)}}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.op{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);font:600 15px Inter;cursor:pointer}.op:hover{background:rgba(242,190,74,.12)}
+.sill{border-radius:26px;aspect-ratio:4/3;background:url(img/sillon.webp) center 25%/cover;margin-top:26px;max-width:460px}
+@media(max-width:860px){.chatw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="chat" style="background:linear-gradient(180deg,transparent,rgba(30,62,110,.35),transparent)">
+<div class="wrap chatw">
+<div>
+<span class="kick">Cotizador por chat</span>
+<h2 class="rv">Cotizá como si me escribieras</h2>
+<p class="rv" style="color:var(--mut);margin:18px 0 0;max-width:520px">Tres respuestas con un toque y se abre WhatsApp con tu consulta lista. Te respondo con opciones de varias compañías.</p>
+<div class="sill rv" role="img" aria-label="Marcelo trabajando desde su casa"></div>
+</div>
+<div class="phone glass rv">
+<div class="top"><img src="img/retrato.webp" alt=""><span style="flex:1"><b style="display:block">Marcelo Udrizar</b><span style="font-size:13px;color:#8CE8BC">● en línea</span></span><button class="op" id="reset" style="min-height:38px;border-color:var(--line);color:var(--ink);font-size:13px">Reiniciar</button></div>
+<div class="msgs" id="msgs" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<style>
+.tes{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.tes::-webkit-scrollbar{display:none}
+.tc{flex:0 0 min(520px,88%);scroll-snap-align:start;padding:30px;display:flex;flex-direction:column;gap:18px}
+.tc blockquote{margin:0;font-family:"Plus Jakarta Sans";font-weight:700;font-size:22px;line-height:1.35}
+.arr{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.ring{width:78px;height:78px;border-radius:50%;padding:3px;background:conic-gradient(var(--gold),var(--grn),var(--cel),var(--gold));flex:none}
+.ring span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--bg2);border:3px solid var(--bg);font-family:"Plus Jakarta Sans";font-weight:800;font-size:20px}
+.casos{margin-top:22px;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:20px;justify-content:space-between}
+</style>
+<section class="sec">
+<div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:34px">
+<div><span class="kick">Clientes</span><h2 class="rv">Lo que dicen quienes ya confían</h2></div>
+<div style="display:flex;gap:10px"><button class="arr" id="tp" aria-label="Anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button class="arr" id="tn" aria-label="Siguiente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+</div>
+<div class="tes" id="tes"></div>
+<div class="casos glass rv" id="casos">
+<div style="display:flex;gap:18px;align-items:center"><span class="ring"><span>03</span></span><div><b style="font-size:19px">Casos del Barrio · Caso 03: choque en cadena</b><p style="margin:4px 0 0;color:var(--mut);font-size:15px">Casos reales de la calle explicados en un reel corto, con un regalo al final.</p></div></div>
+<a class="btn b-glass" href="https://instagram.com/elladobdelseguro">Ver en @elladobdelseguro</a>
+</div>
+</div>
+</section>
+
+<style>
+.faq{display:grid;gap:12px;max-width:880px}
+details{border-radius:18px;padding:0 22px}summary{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-family:"Plus Jakarta Sans";font-weight:700;font-size:18px;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:var(--gold);font-size:22px;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}details p{margin:0 0 20px;color:#D3DEEF}
+.gift{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;padding:44px;border-color:rgba(242,190,74,.45)}
+.gift input{width:100%;min-height:52px;border-radius:12px;border:1px solid var(--line);background:rgba(14,31,56,.6);color:var(--ink);padding:0 14px;font:16px Inter}
+.gift label{font-size:14px;font-weight:600;display:block;margin:10px 0 6px}
+@media(max-width:860px){.gift{grid-template-columns:minmax(0,1fr);padding:28px}}
+</style>
+<section class="sec" id="preguntas" style="padding-top:30px">
+<div class="wrap">
+<span class="kick">Preguntas frecuentes</span>
+<h2 class="rv" style="margin-bottom:34px">Lo que más me consultan</h2>
+<div class="faq" id="faq"></div>
+<div class="gift glass rv" style="margin-top:80px">
+<div><span class="kick" style="color:var(--gold)">Regalo</span><h2 style="font-size:clamp(28px,3.4vw,40px)">Qué hacer en los primeros 30 minutos después de un choque</h2><p style="color:#D3DEEF;margin:16px 0 0">Una guía de una página para tener en la guantera. Te la mando gratis por WhatsApp.</p></div>
+<form id="gform"><label for="gn">Tu nombre</label><input id="gn" required autocomplete="name"><button class="btn b-gold" type="submit" style="width:100%;justify-content:center;margin-top:16px">Pedir la guía por WhatsApp</button><p id="gok" class="src" style="margin:10px 0 0"></p></form>
+</div>
+</div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);background:rgba(9,20,38,.85);position:relative}
+.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding:60px 0 36px}.fg a{color:#D8E2F2;text-decoration:none;display:block;margin:6px 0}
+@media(max-width:760px){.fg{grid-template-columns:minmax(0,1fr)}}
+.bub{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.bub .card{max-width:270px;padding:14px 16px;font-size:15px;position:relative}
+.bub .x{position:absolute;top:-10px;right:-10px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);cursor:pointer}
+@media(max-width:600px){.bub .card{display:none}}
+.wa{width:64px;height:64px;border-radius:50%;background:var(--grn);color:#08241A;display:grid;place-items:center;animation:pu 2.4s infinite}
+</style>
+<footer>
+<div class="wrap fg">
+<div><span style="width:110px;height:110px;border-radius:50%;background:#FFFDF2;display:grid;place-items:center"><img src="img/logo.png" alt="Previsión Futuro Seguros" width="94" height="94"></span><p style="color:var(--mut)">Asesoría y producción de seguros generales.<br>Lunes a sábado de 9 a 18 h.</p></div>
+<div><b>Contacto</b><a href="https://wa.me/5491125883530">WhatsApp 11 2588-3530</a><a href="mailto:previsionfuturo.seg@gmail.com">previsionfuturo.seg@gmail.com</a><a href="https://instagram.com/marceloudrizarseguros">@marceloudrizarseguros</a><a href="https://instagram.com/elladobdelseguro">@elladobdelseguro</a></div>
+<div><b>Zona de atención</b><p style="color:var(--mut);margin:6px 0 0">Quilmes · Bernal · Avellaneda · Berazategui · Ezpeleta · San Francisco Solano · Florencio Varela. Online en todo el país.</p></div>
+</div>
+<div class="wrap" style="border-top:1px solid var(--line);padding:20px 20px 100px"><p class="src" style="margin:0">Marcelo Udrizar · Productor Asesor de Seguros · N° de inscripción en la SSN: 109.334. Superintendencia de Seguros de la Nación: 0800-666-8400 · <a href="https://www.argentina.gob.ar/ssn">www.argentina.gob.ar/ssn</a></p></div>
+</footer>
+<div class="bub">
+<div class="card glass" id="bcard"><button class="x" id="bx" aria-label="Cerrar mensaje">×</button><b style="display:block;margin-bottom:4px">Marcelo</b>Hola. Si tenés alguna duda, escribime y te respondo hoy.</div>
+<a class="wa" href="https://wa.me/5491125883530?text=Hola%20Marcelo%2C%20quiero%20consultar%20por%20un%20seguro" aria-label="Escribir a Marcelo por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=m=>'https://wa.me/5491125883530?text='+encodeURIComponent(m);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const aseg=['ATM Seguros','Sancor Seguros','Zurich','Mercantil Andina','Galicia Seguros','Provincia Seguros','Paraná Seguros','San Cristóbal','Swiss Medical Seguros','CNP Seguros','Hipotecario Seguros','Experta Seguros'];
+$('#marq').innerHTML=aseg.concat(aseg).map((a,i)=>`<span${i>=aseg.length?' aria-hidden="true"':''}>${a}</span>`).join('');
+
+/* Vida y retiro */
+const CIAS=[{n:'CNP Seguros',
+usd:{prod:'CNP Trésor, seguro de vida con ahorro en dólares. Fondo garantizado.',min:60,max:1000,step:10,def:100,esc:[['Mínimo garantizado',2,'Lo que la compañía garantiza por contrato.'],['Promedio estimado',3.1,'Promedio entre el mínimo garantizado y el último rendimiento. Estimación, no garantizada.'],['Si se repite el último año',4.19,'Rendimiento de los últimos 12 meses a octubre de 2026.']],
+nota:'Escenarios calculados sobre tus aportes, antes de impuestos y gastos de la póliza. El 2% es el rendimiento mínimo garantizado del fondo garantizado en dólares; el 4,19% es el rendimiento de esa cartera en los últimos 12 meses, a octubre de 2026. Rendimientos pasados no garantizan rendimientos futuros. Si rescatás antes de los 11 años se aplica una quita. Las primas pueden deducirse de Ganancias, con los límites que fija ARCA. Fuente: CNP Seguros.'},
+ars:{prod:'CNP Trésor, seguro de vida con ahorro en pesos. Fondo garantizado.',min:20000,max:1000000,step:10000,def:50000,esc:[['Mínimo garantizado',4,'Lo que la compañía garantiza por contrato.'],['Promedio estimado',18,'Promedio entre el mínimo garantizado y el último rendimiento. Estimación, no garantizada.'],['Si se repite el último año',31.99,'Rendimiento de los últimos 12 meses a octubre de 2026.']],
+nota:'Montos en pesos nominales, sin descontar la inflación: en los últimos 12 meses fue de 33,13%, así que el poder de compra real puede ser menor. Calculado sobre tus aportes, antes de impuestos y gastos de la póliza. El 4% es el rendimiento mínimo garantizado del fondo garantizado en pesos; el 31,99% es el rendimiento de esa cartera en los últimos 12 meses, a octubre de 2026. Rendimientos pasados no garantizan rendimientos futuros. Si rescatás antes de los 11 años se aplica una quita. Las primas pueden deducirse de Ganancias, con los límites que fija ARCA. Fuente: CNP Seguros.'}}];
+const COL=['rgba(140,203,242,.55)','linear-gradient(90deg,rgba(60,201,138,.6),rgba(140,203,242,.6))','rgba(242,190,74,.7)'];
+let cia=0,mon='usd';
+$('#cias').innerHTML=CIAS.length>1?CIAS.map((c,i)=>`<button class="tab" role="tab" data-c="${i}">${c.n}</button>`).join(''):'';
+const fmtM=(n,m)=>{if(m==='usd')return 'US$ '+Math.round(n).toLocaleString('es-AR');if(n>=1e9)return '$'+(n/1e9).toLocaleString('es-AR',{maximumFractionDigits:2})+' mil millones';if(n>=1e6)return '$'+(n/1e6).toLocaleString('es-AR',{maximumFractionDigits:1})+' millones';return '$'+Math.round(n).toLocaleString('es-AR')};
+const fv=(a,r,y)=>{const n=y*12;if(!r)return a*n;const m=Math.pow(1+r/100,1/12)-1;return a*((Math.pow(1+m,n)-1)/m)};
+const setMon=m=>{mon=m;const d=CIAS[cia][m],ap=$('#aporte');ap.min=d.min;ap.max=d.max;ap.step=d.step;ap.value=d.def;sim()};
+const sim=()=>{const c=CIAS[cia],d=c[mon],e=+$('#edad').value,a=+$('#aporte').value,y=Math.max(0,65-e);
+$('#simTit').textContent=mon==='usd'?'Simulá tu ahorro en dólares':'Simulá tu ahorro en pesos';
+$('#prodTxt').textContent=d.prod;$('#oedad').textContent=e+' años';$('#oaporte').textContent=fmtM(a,mon);
+$('#anios').textContent=y+' años';$('#totAp').textContent=fmtM(a*12*y,mon);
+const vals=d.esc.map(x=>fv(a,x[1],y)),mx=Math.max(...vals)||1;
+$('#esc').innerHTML=d.esc.map((x,i)=>`<div><p><b style="color:var(--ink)">${x[0]} · ${String(x[1]).replace('.',',')}% anual</b> — ${x[2]}</p><div class="bar"><i style="width:${Math.max(vals[i]/mx*100,mon==='ars'?8:0)}%;background:${COL[i]}"></i><span>${fmtM(vals[i],mon)}</span></div></div>`).join('');
+const tarde=fv(a,d.esc[1][1],Math.max(0,y-10));
+$('#simMsg').innerHTML=y>10?`Si esperás 10 años para empezar, en el escenario promedio llegarías con <b style="color:var(--gold)">${fmtM(vals[1]-tarde,mon)} menos</b>. El tiempo es tu mejor aliado.`:'Todavía estás a tiempo de armar un ahorro. Hablemos de tu caso.';
+$('#simNota').textContent=d.nota;
+$$('#cias .tab').forEach((t,i)=>t.setAttribute('aria-selected',i===cia));
+$$('#mons .tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.m===mon));
+$('#vidaWa').href=wa(`Hola Marcelo, tengo ${e} años y quiero armar un plan de ahorro en ${mon==='usd'?'dólares':'pesos'} con ${c.n}, aportando unos ${fmtM(a,mon)} por mes.`)};
+$$('#cias .tab').forEach(t=>t.addEventListener('click',()=>{cia=+t.dataset.c;setMon(mon)}));
+$$('#mons .tab').forEach(t=>t.addEventListener('click',()=>setMon(t.dataset.m)));
+['edad','aporte'].forEach(id=>$('#'+id).addEventListener('input',sim));setMon('usd');
+
+/* Caución */
+const who=[[ 'Alquilás sin garante propietario.','No le pedís favores a familiares ni amigos.','Te guío con los papeles según tu situación.','Sirve para alquilar en todo el país.'],
+['Cobrás tranquilo: una aseguradora garantiza el contrato.','La solicitud del inquilino pasa por un análisis previo.','Respaldo de una compañía regulada por la SSN.'],
+['Sumá la caución como opción para tus inquilinos.','Trabajo con inmobiliarias de todo el país, también del interior.','Te respondo rápido para no perder operaciones.']];
+const wmsg=['Hola Marcelo, soy inquilino y quiero alquilar con caución.','Hola Marcelo, soy propietario y quiero saber cómo funciona la caución.','Hola Marcelo, tengo una inmobiliaria y quiero trabajar con caución de alquiler.'];
+const showWho=i=>{$('#whoBody').innerHTML=`<ul>${who[i].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn b-gold" href="${wa(wmsg[i])}">Consultar por WhatsApp</a>`;$$('#caucion .tab').forEach((t,j)=>t.setAttribute('aria-selected',i===j))};
+$$('#caucion .tab').forEach((t,i)=>t.addEventListener('click',()=>showWho(i)));showWho(0);
+
+
+/* Reclamos */
+const docs=[['Datos del otro vehículo',['Datos de su seguro','Su licencia de conducir','La patente','Su DNI']],['Daños',['Fotos de los daños','Presupuesto de reparación']],['Tus documentos',['Tu licencia de conducir','Tu DNI','DNI del titular, si no manejabas vos','Título o cédula del vehículo']],['Si hubo lesionados',['Constancia de atención médica','Estudios médicos','Certificados de reposo']]];
+let k=0;$('#ckList').innerHTML=docs.map(g=>`<h4>${g[0]}</h4>`+g[1].map(d=>`<label><input type="checkbox" id="ck${k++}">${d}</label>`).join('')).join('');
+const tot=$$('#ckList input').length;
+const ck=()=>{const c=$$('#ckList input:checked').length;$('#ckBar').style.width=(c/tot*100)+'%';
+$('#ckTxt').textContent=c===tot?'¡Tenés todo! Escribime y arrancamos.':`Tenés ${c} de ${tot}. Los de lesionados solo hacen falta si hubo heridos.`;
+$('#ckWa').href=wa(`Hola Marcelo, tuve un siniestro y quiero hacer el reclamo al tercero. Ya tengo ${c} de ${tot} documentos de la lista.`)};
+$$('#ckList input').forEach(i=>i.addEventListener('change',ck));ck();
+
+/* Coberturas */
+const ic={auto:'<path d="M5 17h14l-1.5-6.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5Z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/>',moto:'<circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16l4-6h5l3 6M12 10l-1-3h3"/>',casa:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',com:'<path d="M4 9h16l-1-4H5Z"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/>',llave:'<circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2"/>',art:'<path d="M4 18h16"/><path d="M6 18v-5a6 6 0 0 1 12 0v5"/><path d="M12 7V4"/>',vida:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',gps:'<circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11Z"/>'};
+const cob=[['vida','Vida, retiro y ahorro','Protegé a tu familia y armá tu futuro.',['Vida individual y familiar','Planes de retiro con CNP Seguros','Accidentes personales']],
+['llave','Caución de alquiler','La alternativa al garante, con Hipotecario Seguros.',['Para inquilinos de todo el país','Propietarios e inmobiliarias','Trámite guiado']],
+['auto','Auto','Terceros, terceros completo o todo riesgo.',['Responsabilidad civil obligatoria','Robo e incendio','Daños propios en todo riesgo','Grúa y asistencia según la póliza']],
+['moto','Moto','La cobertura justa para la que usás todos los días.',['Responsabilidad civil obligatoria','Robo e incendio','Opción de rastreo Strix']],
+['casa','Hogar','Combinado familiar para tu casa o departamento.',['Incendio de edificio y contenido','Robo de contenido','Daños por agua y cristales','Responsabilidad civil']],
+['com','Comercio','Integral para tu local y tu mercadería.',['Incendio y robo de mercadería','Cristales y vidrieras','Responsabilidad civil frente a clientes']],
+['art','ART','Obligatoria si tenés empleados.',['Accidentes de trabajo','Enfermedades profesionales','Asesoramiento en altas y siniestros']],
+['gps','Rastreo Strix','Localización y recupero de tu vehículo.',['Auto y moto','Complemento de tu seguro']]];
+$('#cov').innerHTML=cob.map((c,i)=>`<button class="cv2 glass rv" aria-expanded="false"><span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[c[0]]}</svg></span><span class="h">${c[1]}</span><span class="p">${c[2]}</span><span class="ul">${c[3].map(x=>`<span>${x}</span>`).join('')}</span><span class="mas">Ver qué cubre +</span></button>`).join('');
+$$('.cv2').forEach(b=>{b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);b.querySelector('.mas').textContent=o?'Ver qué cubre +':'Cerrar −'});
+b.addEventListener('pointermove',e=>{if(reduce)return;const r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform=`perspective(900px) rotateX(${-y*6}deg) rotateY(${x*6}deg) translateY(-4px)`});
+b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+/* Hogar */
+const M=n=>'$'+n.toLocaleString('es-AR',{maximumFractionDigits:1})+' M';
+const calc=()=>{const vr=+$('#vr').value,sa=+$('#sa').value;let dn=+$('#dn').value;if(dn>vr){dn=vr;$('#dn').value=vr}
+const r=Math.min(1,sa/vr),pago=Math.round(dn*r*10)/10,prop=Math.round((dn-pago)*10)/10,pc=Math.round(r*100);
+$('#ovr').textContent=M(vr);$('#osa').textContent=M(sa);$('#odn').textContent=M(dn);$('#pct').textContent=pc+'%';
+const f=$('#fill'),h=76*r;f.setAttribute('y',88-h);f.setAttribute('height',h);
+$('#t2').textContent=M(pago);$('#t3').textContent=M(prop);
+$('#b2').style.width=(dn?pago/dn*100:0)+'%';$('#b3').style.width=(dn?prop/dn*100:0)+'%';
+$('#msg').innerHTML=r<1?`Aseguraste tu casa al ${pc}%, entonces el seguro te paga el ${pc}% del daño. <b style="color:var(--gold)">Actualizando tu póliza, te cubre completo.</b>`:'<b style="color:#8CE8BC">¡Bien!</b> Tu casa está asegurada por lo que vale.'};
+['vr','sa','dn'].forEach(id=>$('#'+id).addEventListener('input',calc));
+$$('.ex button').forEach(b=>b.addEventListener('click',()=>{$('#dn').value=b.dataset.d;calc()}));calc();
+
+/* Chat */
+const pasos=[['Hola, soy Marcelo. ¿Qué querés asegurar?',['Vida o retiro','Caución','Auto','Moto','Hogar','Comercio','Me chocaron']],['Perfecto. ¿En qué zona estás?',['Quilmes','Bernal','Avellaneda','Berazategui','Varela','Otra zona']],['Última: ¿hoy tenés algún seguro contratado?',['Sí, quiero comparar','No, es nuevo']]];
+let resp=[];
+const chat=()=>{let h='';pasos.forEach((p,i)=>{if(i<=resp.length)h+=`<div class="m me">${p[0]}</div>`;if(resp[i])h+=`<div class="m yo">${esc(resp[i])}</div>`});
+if(resp.length<pasos.length)h+=`<div class="ops">${pasos[resp.length][1].map(o=>`<button class="op" data-o="${o}">${o}</button>`).join('')}</div>`;
+else h+=`<div class="m me">¡Listo! Tocá el botón y te respondo por WhatsApp con opciones de varias compañías.</div><a class="btn b-grn" style="justify-content:center" href="${wa('Hola Marcelo, quiero cotizar: '+resp[0]+'. Zona: '+resp[1]+'. '+resp[2])}">Enviar por WhatsApp →</a>`;
+$('#msgs').innerHTML=h;$$('#msgs .op').forEach(b=>b.addEventListener('click',()=>{resp.push(b.dataset.o);chat()}))};
+$('#reset').addEventListener('click',()=>{resp=[];chat()});chat();
+
+/* Testimonios */
+const tes=[['Marcelo me explicó todo sin apuro, sin palabras raras. Contraté el seguro de mi auto y del negocio. No lo cambio por nada.','Roberto M.','Comerciante, Quilmes'],['Necesitaba la caución para alquilar y en una sola llamada Marcelo me resolvió todo. Súper rápido y honesto con los precios.','Carolina L.','Inquilina, Berazategui'],['Tuve un siniestro y Marcelo estuvo presente desde el primer momento. Es la diferencia entre tener un productor y tener un amigo de confianza.','José P.','Transportista, Florencio Varela']];
+$('#tes').innerHTML=tes.map(t=>`<figure class="tc glass" style="margin:0"><blockquote>“${t[0]}”</blockquote><figcaption style="color:var(--mut)"><b style="color:var(--ink)">${t[1]}</b> · ${t[2]}</figcaption></figure>`).join('');
+const tsc=d=>{const el=$('#tes'),w=el.querySelector('.tc').offsetWidth+18;el.scrollBy({left:d*w,behavior:'smooth'})};
+$('#tp').addEventListener('click',()=>tsc(-1));$('#tn').addEventListener('click',()=>tsc(1));
+$('#tes').tabIndex=0;$('#tes').addEventListener('keydown',e=>{if(e.key==='ArrowRight')tsc(1);if(e.key==='ArrowLeft')tsc(-1)});
+
+/* FAQ */
+const fq=[['¿Qué gano contratando con un productor?','Analizo tu situación, comparo varias compañías, te explico qué cubre cada póliza y te acompaño cuando tenés un siniestro.'],['¿Para qué me sirve un seguro de vida si soy joven?','Si alguien depende de vos, lo protegés. Y cuanto más joven empezás un plan de retiro o ahorro, menos te cuesta por mes llegar a tu objetivo.'],['Me chocaron y no tuve la culpa, ¿qué hago?','Si sos mi cliente, avisame apenas pase. Te digo qué datos tomar y te conecto con el estudio jurídico especialista en siniestros con el que trabajo, que gestiona el reclamo ante la aseguradora del otro hasta que cobrás. No tiene ningún costo para vos.'],['¿Cómo funciona la caución de alquiler?','Una aseguradora le garantiza al propietario que se va a cumplir el contrato. Reemplaza la garantía propietaria y se tramita en pocos días.'],['¿Qué pasa si aseguro mi casa por menos de lo que vale?','Ante un daño, la compañía puede pagarte en proporción a lo que aseguraste. Por eso conviene revisar la póliza cada año.'],['¿Atendés fuera de Quilmes?','Sí. Presencial en Quilmes, Bernal, Avellaneda, Berazategui, Ezpeleta, San Francisco Solano y Florencio Varela, y online en todo el país.']];
+$('#faq').innerHTML=fq.map(f=>`<details class="glass"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+$('#gform').addEventListener('submit',e=>{e.preventDefault();const n=$('#gn').value.trim();const a=document.createElement('a');a.href=wa('Hola Marcelo, soy '+n+'. Quiero la guía gratis de qué hacer después de un choque.');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();$('#gok').textContent='Se abrió WhatsApp con tu pedido. Si no se abrió, escribime al 11 2588-3530.'});
+$('#bx').addEventListener('click',()=>$('#bcard').remove());
+
+/* Gráficos */
+if(window.Chart){
+Chart.defaults.color='#B3C2DA';Chart.defaults.font.family='Inter';Chart.defaults.borderColor='rgba(255,255,255,.08)';
+const io=(el,fn)=>{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:.3});o.observe(el)};
+io($('#cZona'),()=>new Chart($('#cZona'),{type:'doughnut',data:{labels:['Oeste GBA','Sur GBA','CABA','Norte GBA'],datasets:[{data:[48.4,31.3,16.2,4.0],backgroundColor:['#6E9CF0','#F2BE4A','#8CCBF2','#3CC98A'],borderColor:'#13294B',borderWidth:4,hoverOffset:14}]},options:{maintainAspectRatio:false,cutout:'62%',animation:{duration:1400},plugins:{legend:{position:'right',labels:{boxWidth:14,padding:14,font:{size:14}}},tooltip:{callbacks:{label:c=>' '+c.label+': '+String(c.raw).replace('.',',')+'%'}}}}}));
+io($('#cRobos'),()=>new Chart($('#cRobos'),{type:'bar',data:{labels:['2023','2024'],datasets:[{label:'Robos denunciados',data:[91574,103574],backgroundColor:['rgba(140,203,242,.6)','rgba(242,190,74,.85)'],borderRadius:12,maxBarThickness:90}]},options:{maintainAspectRatio:false,animation:{duration:1400},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>' '+c.raw.toLocaleString('es-AR')+(c.dataIndex?' (aprox.)':'')}}},scales:{y:{beginAtZero:true,ticks:{callback:v=>v.toLocaleString('es-AR')}},x:{grid:{display:false}}}}}));
+}
+
+const count=el=>{const t=+el.dataset.n,d=+(el.dataset.d||0),st=performance.now();const f=now=>{const p=Math.min(1,(now-st)/1500),v=t*(1-Math.pow(1-p,3));el.textContent=v.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d});if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+if(!reduce){const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);co.unobserve(e.target)}}),{threshold:.6});$$('[data-n]').forEach(el=>co.observe(el))}
+
+if(window.gsap&&!reduce){
+gsap.registerPlugin(ScrollTrigger);
+const p=$('#roadPath'),L=p.getTotalLength();gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2,ease:'power2.out',scrollTrigger:{trigger:'.road',start:'top 85%'}});
+gsap.from('.hero .rv',{y:40,opacity:0,duration:1,stagger:.12,ease:'power3.out'});
+if(innerWidth>860)gsap.to('.hero .ph',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+$$('.rv').filter(el=>!el.closest('.hero')).forEach(el=>gsap.from(el,{y:34,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+}
+}
+</script>
+<script>
+/* Medición: completá los ID y se activa sola */
+{const GA_ID='',PIXEL_ID='';
+if(GA_ID){const g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA_ID)}
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView')}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]');if(!a)return;const sec=(a.closest('section,footer,.bub')||{}).id||'flotante';
+if(window.gtag)gtag('event','contacto_whatsapp',{seccion:sec});if(window.fbq)fbq('track','Contact',{content_name:sec})},true);}
+</script>
+</body>
+</html>
