@@ -566,6 +566,9 @@ if(GA_ID){const g=document.createElement('script');g.async=1;g.src='https://www.
 if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView')}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]');if(!a)return;const sec=(a.closest('section,footer,.bub')||{}).id||'flotante';
 if(window.gtag)gtag('event','contacto_whatsapp',{seccion:sec});if(window.fbq)fbq('track','Contact',{content_name:sec})},true);}
+
+/* Ir a una sección desde los enlaces cortos */
+{const ir=new URLSearchParams(location.search).get('ir');if(ir&&/^[a-z]+$/.test(ir)){addEventListener('load',()=>{const el=document.getElementById(ir);if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),300)})}}
 </script>
 </body>
 </html>

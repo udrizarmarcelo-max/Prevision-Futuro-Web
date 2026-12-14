@@ -1,0 +1,69 @@
+{
+  "redirects": [
+    {
+      "source": "/ig",
+      "destination": "/?utm_source=instagram&utm_medium=bio&utm_campaign=marcelo",
+      "permanent": false
+    },
+    {
+      "source": "/ladob",
+      "destination": "/?utm_source=instagram&utm_medium=bio&utm_campaign=ladob",
+      "permanent": false
+    },
+    {
+      "source": "/historia",
+      "destination": "/?utm_source=instagram&utm_medium=historia&utm_campaign=stories",
+      "permanent": false
+    },
+    {
+      "source": "/wa",
+      "destination": "/?utm_source=whatsapp&utm_medium=perfil&utm_campaign=perfil",
+      "permanent": false
+    },
+    {
+      "source": "/fb",
+      "destination": "/?utm_source=facebook&utm_medium=perfil&utm_campaign=perfil",
+      "permanent": false
+    },
+    {
+      "source": "/google",
+      "destination": "/?utm_source=google&utm_medium=perfil_empresa&utm_campaign=maps",
+      "permanent": false
+    },
+    {
+      "source": "/mail",
+      "destination": "/?utm_source=email&utm_medium=firma&utm_campaign=firma",
+      "permanent": false
+    },
+    {
+      "source": "/qr",
+      "destination": "/?utm_source=impreso&utm_medium=qr&utm_campaign=tarjetas_flyers",
+      "permanent": false
+    },
+    {
+      "source": "/caucion",
+      "destination": "/?utm_source=enlace&utm_medium=directo&utm_campaign=caucion&ir=caucion",
+      "permanent": false
+    },
+    {
+      "source": "/retiro",
+      "destination": "/?utm_source=enlace&utm_medium=directo&utm_campaign=retiro&ir=vida",
+      "permanent": false
+    },
+    {
+      "source": "/reclamos",
+      "destination": "/?utm_source=enlace&utm_medium=directo&utm_campaign=reclamos&ir=reclamos",
+      "permanent": false
+    },
+    {
+      "source": "/hogar",
+      "destination": "/?utm_source=enlace&utm_medium=directo&utm_campaign=hogar&ir=hogar",
+      "permanent": false
+    },
+    {
+      "source": "/cotizar",
+      "destination": "/?utm_source=enlace&utm_medium=directo&utm_campaign=cotizar&ir=chat",
+      "permanent": false
+    }
+  ]
+}
